@@ -208,8 +208,8 @@ class PretokDataset(torch.utils.data.IterableDataset):
             for shard in shard_filenames:
                 # open the dataset for reading but keep it on disk with memmap
                 m = np.memmap(shard, dtype=np.uint16, mode="r")
-                num_batches = len(m) // self.max_seq_len
-                num_batches -= 1  # drop the last partial batch
+                # Each full input window needs one more token for its final target.
+                num_batches = (len(m) - 1) // self.max_seq_len
                 assert num_batches > 0, "this shard is way too small? investigate."
                 ixs = list(range(num_batches))
                 rng.shuffle(ixs)
