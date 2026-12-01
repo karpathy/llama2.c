@@ -87,3 +87,21 @@ def test_python():
     text = text.encode('ascii') # turn into bytes
 
     assert text == expected_stdout
+
+
+@pytest.mark.parametrize("tokens,starts", [(5, [0]), (8, [0]), (9, [0, 4])])
+def test_complete_pretokenized_windows(tmp_path, monkeypatch, tokens, starts):
+    from itertools import islice
+    import numpy as np
+    import tinystories
+
+    monkeypatch.setattr(tinystories, "DATA_CACHE_DIR", str(tmp_path))
+    shard_dir = tmp_path / "TinyStories_all_data"
+    shard_dir.mkdir()
+    np.arange(tokens, dtype=np.uint16).tofile(shard_dir / "shard.bin")
+    ds = tinystories.PretokDataset("val", max_seq_len=4, vocab_size=0, vocab_source="llama2")
+    samples = list(islice(ds, len(starts)))
+    assert sorted(x[0].item() for x, y in samples) == starts
+    for x, y in samples:
+        assert x.shape == y.shape == (4,)
+        assert torch.equal(x + 1, y)
