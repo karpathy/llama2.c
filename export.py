@@ -275,6 +275,8 @@ def hf_export(llama_model, filepath, group_size=64, dtype=torch.float32):
     # Sometimes we have repeated key values for the heads
     dim = llama_model.params.dim
     num_key_value_heads = llama_model.params.n_kv_heads
+    if num_key_value_heads is None:
+        num_key_value_heads = llama_model.params.n_heads
     n_rep = llama_model.params.n_heads // num_key_value_heads
     key_value_dim = dim // n_rep
 
@@ -317,7 +319,6 @@ def hf_export(llama_model, filepath, group_size=64, dtype=torch.float32):
     intermediate_size = llama_model.layers[0].feed_forward.w1.weight.shape[0]
     num_hidden_layers = llama_model.params.n_layers
     num_attention_heads = llama_model.params.n_heads
-    num_key_value_heads = llama_model.params.n_kv_heads
     max_position_embeddings = llama_model.params.max_seq_len
     rms_norm_eps = llama_model.params.norm_eps
 
