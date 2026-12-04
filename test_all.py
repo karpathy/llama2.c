@@ -40,6 +40,20 @@ expected_stdout = b'Once upon a time, there was a little girl named Lily. She lo
 # -----------------------------------------------------------------------------
 # actual tests
 
+@pytest.mark.parametrize("kv_heads,expected_heads", [(None, 2), (2, 2), (1, 1)])
+def test_hf_export_kv_heads(tmp_path, kv_heads, expected_heads):
+    transformers = pytest.importorskip("transformers")
+    from export import hf_export
+
+    args = ModelArgs(dim=16, n_layers=1, n_heads=2, n_kv_heads=kv_heads,
+                     vocab_size=32, hidden_dim=32, max_seq_len=16)
+    hf_export(Transformer(args), str(tmp_path))
+
+    config = transformers.LlamaConfig.from_pretrained(tmp_path)
+    weights = torch.load(tmp_path / "pytorch_model.bin")
+    assert config.num_key_value_heads == expected_heads
+    assert weights["model.layers.0.self_attn.k_proj.weight"].shape == (expected_heads * 8, 16)
+
 def test_runc():
     """ Forwards a model against a known-good desired outcome in run.c for 200 steps"""
     attempt_download_files()
