@@ -1,0 +1,27 @@
+# Compiled binaries and test outputs
+run
+runq
+testc
+*.exe
+*.o
+*.dSYM/
+err.txt
+stdout.txt
+test/
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+
+# Large raw/generated Kannada corpus & model checkpoints
+kannada_science/raw_diksha/
+kannada_science/corpus/*
+!kannada_science/corpus/qa_eval50.jsonl
+!kannada_science/corpus/qa_authored_train.jsonl
+kannada_science/data/*
+!kannada_science/data/eval_sentences.txt
+!kannada_science/data/tokenizer_comparison_tok4096.json
+kannada_science/out/*
+!kannada_science/out/train_metrics.json
+!kannada_science/out/eval50_results.json
