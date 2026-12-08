@@ -1,0 +1,1487 @@
+{
+  "summary": {
+    "num_questions": 50,
+    "retriever_hit1": 38,
+    "retriever_hit3": 44,
+    "avg_cpu_tok_per_sec": 1131.5,
+    "no_rag": {
+      "avg_word_f1": 0.045,
+      "avg_char3_f1": 0.085,
+      "non_empty_count": 50,
+      "repetition_loop_count": 1,
+      "char3_f1_ge_0.45": 0,
+      "char3_f1_0.20_to_0.45": 5,
+      "char3_f1_lt_0.20": 45
+    },
+    "rag": {
+      "avg_word_f1": 0.087,
+      "avg_char3_f1": 0.131,
+      "non_empty_count": 50,
+      "repetition_loop_count": 0,
+      "char3_f1_ge_0.45": 1,
+      "char3_f1_0.20_to_0.45": 8,
+      "char3_f1_lt_0.20": 41
+    },
+    "oracle": {
+      "avg_word_f1": 0.093,
+      "avg_char3_f1": 0.132,
+      "non_empty_count": 50,
+      "repetition_loop_count": 0,
+      "char3_f1_ge_0.45": 1,
+      "char3_f1_0.20_to_0.45": 10,
+      "char3_f1_lt_0.20": 39
+    }
+  },
+  "results": [
+    {
+      "id": "q01",
+      "topic": "ಜೀವಕೋಶ",
+      "question": "ಜೀವಕೋಶವನ್ನು ಕಂಡುಹಿಡಿದ ವಿಜ್ಞಾನಿ ಯಾರು?",
+      "reference_answer": "ಜೀವಕೋಶವನ್ನು ರಾಬರ್ಟ್ ಹುಕ್ ಕಂಡುಹಿಡಿದರು.",
+      "gold_paragraph_id": "p_0000",
+      "retrieved_paragraph_id": "p_0400",
+      "retrieved_score": 0.2251,
+      "retriever_hit1": false,
+      "retriever_hit3": false,
+      "no_rag": {
+        "answer": "ಸಸ್ಯಗಳು ನೀರನ್ನು ಆವಿಯ ರೂಪದಲ್ಲಿ ಹೊರಹಾಕುವ ಕ್ರಿಯೆಗೆ ಭಾಷ್ಪವಿಸರ್ಜನೆ ಎನ್ನುವರು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.064,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪ್ರೋಟೀನ್‌ಗಳು ಪೆಪ್ಟೈಡ್ ಬಂಧಗಳಿಂದ ಸೇರಿಸಲ್ಪಟ್ಟ ಅಮೀನೋ ಆಮ್ಲಗಳಿಂದ ರಚಿತವಾಗಿವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಕೋಶಪೊರೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.054,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q02",
+      "topic": "ಜೀವಕೋಶ",
+      "question": "ಜೀವಕೋಶಕ್ಕೆ ಒಳಬರುವ ಮತ್ತು ಹೊರಹೋಗುವ ವಸ್ತುಗಳ ಚಲನೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಪೊರೆ ಯಾವುದು?",
+      "reference_answer": "ಕೋಶಪೊರೆಯು ಜೀವಕೋಶಕ್ಕೆ ಒಳಬರುವ ಮತ್ತು ಹೊರಹೋಗುವ ವಸ್ತುಗಳ ಚಲನೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಅರೆವ್ಯಾಪ್ಯ ಪೊರೆಯಾಗಿದೆ.",
+      "gold_paragraph_id": "p_0000",
+      "retrieved_paragraph_id": "p_0000",
+      "retrieved_score": 0.261,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಲೋಹವು ತೇವಾಂಶ ಮತ್ತು ಆಮ್ಲಗಳಿಂದ ನಶಿಸುವುದನ್ನು ಸಂಕ್ಷಾರಣ ಎನ್ನುವರು; ಬಣ್ಣ ಹಚ್ಚುವುದು, ಎಣ್ಣೆ ಹಚ್ಚುವುದು ಮತ್ತು ಗ್ಯಾಲ್ವನೀಕರಣದಿಂದ ತಡೆಗಟ್ಟಬಹುದು.",
+        "word_f1": 0.083,
+        "char3_f1": 0.101,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಕೋಶಪೊರೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.112,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಕೋಶಪೊರೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.112,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q03",
+      "topic": "ಜೀವಕೋಶ",
+      "question": "ನ್ಯೂಕ್ಲಿಯಾರ್ ಪೊರೆ ಇಲ್ಲದ ಜೀವಕೋಶಗಳನ್ನು ಹೊಂದಿರುವ ಜೀವಿಗಳನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+      "reference_answer": "ನ್ಯೂಕ್ಲಿಯಾರ್ ಪೊರೆ ಇಲ್ಲದ ಜೀವಕೋಶಗಳನ್ನು ಹೊಂದಿರುವ ಜೀವಿಗಳನ್ನು ಪ್ರೊಕ್ಯಾರಿಯೋಟ್ ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0000",
+      "retrieved_paragraph_id": "p_0000",
+      "retrieved_score": 0.3098,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಜೀವವಿಕಾಸದ ಪಿತಾಮಹ",
+        "word_f1": 0.0,
+        "char3_f1": 0.024,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ನ್ಯೂಕ್ಲಿಯಾರ್ ಪೊರೆ ಇಲ್ಲದ ಜೀವಕೋಶಗಳನ್ನು ಹೊಂದಿರುವ ಜೀವಿಗಳನ್ನು ಪ್ರೊ ಕ್ಯಾರಿಯೋಟ್ ಎನ್ನುವರು.",
+        "word_f1": 0.824,
+        "char3_f1": 1.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ನ್ಯೂಕ್ಲಿಯಾರ್ ಪೊರೆ ಇಲ್ಲದ ಜೀವಕೋಶಗಳನ್ನು ಹೊಂದಿರುವ ಜೀವಿಗಳನ್ನು ಪ್ರೊ ಕ್ಯಾರಿಯೋಟ್ ಎನ್ನುವರು.",
+        "word_f1": 0.824,
+        "char3_f1": 1.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q04",
+      "topic": "ಜೀವಕೋಶ",
+      "question": "ಸಸ್ಯಗಳಲ್ಲಿ ಮಾತ್ರ ಕಂಡುಬರುವ ಕಣದಂಗ ಯಾವುದು?",
+      "reference_answer": "ಪ್ಲಾಸ್ಟಿಡ್ ಸಸ್ಯಗಳಲ್ಲಿ ಮಾತ್ರ ಕಂಡುಬರುವ ಕಣದಂಗವಾಗಿದೆ.",
+      "gold_paragraph_id": "p_0001",
+      "retrieved_paragraph_id": "p_0001",
+      "retrieved_score": 0.3556,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಪ್ರಾಣಿಗಳಿಗೆ ಮತ್ತು ಅವುಗಳ ನೈಸರ್ಗಿಕ ಆವಾಸಕ್ಕೆ ಧಕ್ಕೆಯಾಗದಂತೆ ವನ್ಯಜೀವಿಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಪ್ರದೇಶವೇ ವನ್ಯಜೀವಿಧಾಮವಾಗಿದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.071,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪ್ಲಾಸ್ಟಿಡ್",
+        "word_f1": 0.333,
+        "char3_f1": 0.314,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಪ್ಲಾಸ್ಟಿಡ್",
+        "word_f1": 0.333,
+        "char3_f1": 0.314,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q05",
+      "topic": "ಜೀವಕೋಶ",
+      "question": "ಸಂಗ್ರಹಣಾ ಚೀಲ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಜೀವಕೋಶದ ಕಣದಂಗ ಯಾವುದು?",
+      "reference_answer": "ರಸದಾನಿಯನ್ನು ಸಂಗ್ರಹಣಾ ಚೀಲ ಎಂದು ಕರೆಯುತ್ತಾರೆ.",
+      "gold_paragraph_id": "p_0000",
+      "retrieved_paragraph_id": "p_0000",
+      "retrieved_score": 0.2589,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಕೋಶಪೊರೆ ಮತ್ತು ಕೋಶಕೇಂದ್ರ",
+        "word_f1": 0.0,
+        "char3_f1": 0.036,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಕೋಶಪೊರೆ ಮತ್ತು ಕೋಶಕೇಂದ್ರ",
+        "word_f1": 0.0,
+        "char3_f1": 0.036,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಕೋಶಪೊರೆ ಮತ್ತು ಕೋಶಕೇಂದ್ರ",
+        "word_f1": 0.0,
+        "char3_f1": 0.036,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q06",
+      "topic": "ಜೀವಕೋಶ",
+      "question": "ಜೀವಕೋಶದಲ್ಲಿ ವಸ್ತುಗಳ ಸಂಗ್ರಹಣೆ, ಸುಧಾರಣೆ ಮತ್ತು ಪ್ಯಾಕ್ ಮಾಡುವ ಕಣದಂಗ ಯಾವುದು?",
+      "reference_answer": "ಗಾಲ್ಗೀ ಸಂಕೀರ್ಣವು ವಸ್ತುಗಳ ಸಂಗ್ರಹಣೆ, ಸುಧಾರಣೆ ಹಾಗೂ ಪ್ಯಾಕ್ ಮಾಡುವ ಕಣದಂಗವಾಗಿದೆ.",
+      "gold_paragraph_id": "p_0001",
+      "retrieved_paragraph_id": "p_0001",
+      "retrieved_score": 0.4364,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಕಲ್ಲಿದ್ದಲು ಡಾಂಬರನ್ನು ಸಂಶ್ಲೇಷಿತ ರಂಗುಗಳು, ಔಷಧಗಳು, ಸ್ಫೋಟಕಗಳು, ಪ್ಲಾಸ್ಟಿಕ್ ಮತ್ತು ಬಣ್ಣಗಳ ತಯಾರಿಕೆಯಲ್ಲಿ ಬಳಸುತ್ತಾರೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.038,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪ್ಲಾಸ್ಟಿಡ್",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಪ್ಲಾಸ್ಟಿಡ್",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q07",
+      "topic": "ಸಸ್ಯಗಳಲ್ಲಿ ಪೋಷಣೆ",
+      "question": "ಸ್ವಪೋಷಕ ಜೀವಿಗಳು ಎಂದರೇನು?",
+      "reference_answer": "ತಮ್ಮ ಆಹಾರವನ್ನು ತಾವೇ ಸಂಶ್ಲೇಷಿಸಿಕೊಳ್ಳುವ ಜೀವಿಗಳನ್ನು ಸ್ವಪೋಷಕಗಳು ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0265",
+      "retrieved_paragraph_id": "p_0265",
+      "retrieved_score": 0.19,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಜೀವಗೋಳವು ಜೀವಗೋಳ",
+        "word_f1": 0.0,
+        "char3_f1": 0.027,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣ ಕ್ರಿಯೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.127,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣ ಕ್ರಿಯೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.127,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q08",
+      "topic": "ಸಸ್ಯಗಳಲ್ಲಿ ಪೋಷಣೆ",
+      "question": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯಲ್ಲಿ ಸೌರಶಕ್ತಿಯನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವ ವರ್ಣಕ ಯಾವುದು?",
+      "reference_answer": "ಪತ್ರಹರಿತ್ತು (ಕ್ಲೋರೊಫಿಲ್) ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯಲ್ಲಿ ಸೌರಶಕ್ತಿಯನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವ ವರ್ಣಕವಾಗಿದೆ.",
+      "gold_paragraph_id": "p_0265",
+      "retrieved_paragraph_id": "p_0265",
+      "retrieved_score": 0.346,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಮಸೂರವನ್ನು ಪಾರದರ್ಶಕ ಗಾಜಿನ ವಸ್ತುಗಳಿಂದ ತಯಾರಿಸುತ್ತಾರೆ ಮತ್ತು ಅದು ವಕ್ರೀಭವನದ ಮೂಲಕ ಬೆಳಕನ್ನು ಹಾಯಿಸುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.072,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪತ್ರಹರಿತ್ತು",
+        "word_f1": 0.286,
+        "char3_f1": 0.196,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಪತ್ರಹರಿತ್ತು",
+        "word_f1": 0.286,
+        "char3_f1": 0.196,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q09",
+      "topic": "ಸಸ್ಯಗಳಲ್ಲಿ ಪೋಷಣೆ",
+      "question": "ಸಸ್ಯಗಳಿಂದ ಸಂಶ್ಲೇಷಿಸಲ್ಪಟ್ಟ ಆಹಾರವು ಯಾವ ರೂಪದಲ್ಲಿ ಸಂಗ್ರಹವಾಗುತ್ತದೆ?",
+      "reference_answer": "ಸಸ್ಯಗಳಿಂದ ಸಂಶ್ಲೇಷಿಸಲ್ಪಟ್ಟ ಆಹಾರವು ಪಿಷ್ಠದ ರೂಪದಲ್ಲಿ ಸಂಗ್ರಹವಾಗುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0265",
+      "retrieved_paragraph_id": "p_0265",
+      "retrieved_score": 0.3345,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಬೆಳಕಿನ ಕಿರಣವು ಒಂದು ಮೇಲ್ಮೈಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದು ಅದೇ ಮಾಧ್ಯಮಕ್ಕೆ ಮರಳುವುದನ್ನು ಬೆಳಕಿನ ಪ್ರತಿಫಲನ ಎನ್ನುತ್ತಾರೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.028,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪಿಷ್ಠದ ಕಾರ್ಬನ್ ಡೈ ಆಕ್ಸೈಡ್",
+        "word_f1": 0.2,
+        "char3_f1": 0.103,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಪಿಷ್ಠದ ಕಾರ್ಬನ್ ಡೈ ಆಕ್ಸೈಡ್",
+        "word_f1": 0.2,
+        "char3_f1": 0.103,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q10",
+      "topic": "ಸಸ್ಯಗಳಲ್ಲಿ ಪೋಷಣೆ",
+      "question": "ಕಲ್ಲು ಹೂವಿನಲ್ಲಿ ಸಹಜೀವನ ನಡೆಸುವ ಎರಡು ಜೀವಿಗಳು ಯಾವುವು?",
+      "reference_answer": "ಕಲ್ಲು ಹೂವಿನಲ್ಲಿ ಶೈವಲ ಮತ್ತು ಶಿಲೀಂಧ್ರಗಳು ಜೊತೆಯಾಗಿ ಸಹಜೀವನ ನಡೆಸುತ್ತವೆ.",
+      "gold_paragraph_id": "p_0091",
+      "retrieved_paragraph_id": "p_0260",
+      "retrieved_score": 0.2323,
+      "retriever_hit1": false,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಹೂವಿನಲ್ಲಿ ಪುಷ್ಪಪತ್ರ ಮತ್ತು ಪುಷ್ಪದಳಗಳ ಕಾರ್ಯವೇನು?",
+        "word_f1": 0.308,
+        "char3_f1": 0.206,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಏಕಲಿಂಗಿ ಹೂವು",
+        "word_f1": 0.0,
+        "char3_f1": 0.03,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಶೈವಲವು ಆಶ್ರಯ, ನೀರು ಮತ್ತು ಖನಿಜಗಳನ್ನು ಶೈವಲಕ್ಕೆ ಒದಗಿಸುತ್ತವೆ.",
+        "word_f1": 0.133,
+        "char3_f1": 0.226,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q11",
+      "topic": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ",
+      "question": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಕ್ರಿಯೆಯ ಉತ್ಪನ್ನಗಳು ಯಾವುವು?",
+      "reference_answer": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯಲ್ಲಿ ಸಕ್ಕರೆ (ಗ್ಲೂಕೋಸ್) ಮತ್ತು ಆಮ್ಲಜನಕ ಉತ್ಪತ್ತಿಯಾಗುತ್ತವೆ.",
+      "gold_paragraph_id": "p_0455",
+      "retrieved_paragraph_id": "p_0455",
+      "retrieved_score": 0.2128,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಪ್ರಾಣಿಗಳಿಗೆ ಮತ್ತು ಅವುಗಳ ನೈಸರ್ಗಿಕ ಆವಾಸಕ್ಕೆ ಧಕ್ಕೆಯಾಗದಂತೆ ವನ್ಯಜೀವಿಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಪ್ರದೇಶವೇ ವನ್ಯಜೀವಿಧಾಮವಾಗಿದೆ.",
+        "word_f1": 0.125,
+        "char3_f1": 0.075,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಆಮ್ಲಜನಕ",
+        "word_f1": 0.286,
+        "char3_f1": 0.145,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಆಮ್ಲಜನಕ",
+        "word_f1": 0.286,
+        "char3_f1": 0.145,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q12",
+      "topic": "ಪ್ರಾಣಿಗಳಲ್ಲಿ ಪೋಷಣೆ",
+      "question": "ಜಠರದ ಒಳಪದರವು ಯಾವ ರಸಗಳನ್ನು ಸ್ರವಿಸುತ್ತದೆ?",
+      "reference_answer": "ಜಠರದ ಒಳಪದರವು ಲೋಳೆ, ಹೈಡ್ರೋಕ್ಲೋರಿಕ್ ಆಮ್ಲ ಮತ್ತು ಜೀರ್ಣರಸಗಳನ್ನು ಸ್ರವಿಸುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0285",
+      "retrieved_paragraph_id": "p_0285",
+      "retrieved_score": 0.4803,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ರೇಷ್ಮೆ ಹುಳು ಹಿಪ್ಪು ನೇರಳೆಯ ಎಲೆಯನ್ನು ಆಹಾರವಾಗಿ ಸೇವಿಸುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.18,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಹೈಡ್ರೋಕ್ಲೋರಿಕ್ ಆಮ್ಲ",
+        "word_f1": 0.4,
+        "char3_f1": 0.405,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಹೈಡ್ರೋಕ್ಲೋರಿಕ್ ಆಮ್ಲ",
+        "word_f1": 0.4,
+        "char3_f1": 0.405,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q13",
+      "topic": "ಪ್ರಾಣಿಗಳಲ್ಲಿ ಪೋಷಣೆ",
+      "question": "ಪಿತ್ತರಸವು ಯಾವ ಆಹಾರ ಘಟಕದ ಜೀರ್ಣಕ್ರಿಯೆಯಲ್ಲಿ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತದೆ?",
+      "reference_answer": "ಪಿತ್ತರಸವು ಕೊಬ್ಬಿನ ಜೀರ್ಣಕ್ರಿಯೆಯಲ್ಲಿ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0285",
+      "retrieved_paragraph_id": "p_0285",
+      "retrieved_score": 0.3743,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಹೈಡ್ರೋಕ್ಲೋರಿಕ್ ಆಮ್ಲ ಮತ್ತು ಜೀರ್ಣರಸ",
+        "word_f1": 0.0,
+        "char3_f1": 0.1,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಜಠರದ ಮೇಲುಗಡೆ ಬಲ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಜಠರದ ಮೇಲುಗಡೆ ಬಲ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q14",
+      "topic": "ಜೀವ ಕ್ರಿಯೆಗಳು",
+      "question": "ಸಣ್ಣ ಕರುಳಿನಲ್ಲಿ ಆಹಾರ ಹೀರಿಕೊಳ್ಳುವ ಮೇಲ್ಮೈ ಪ್ರದೇಶವನ್ನು ಹೆಚ್ಚಿಸುವ ರಚನೆಗಳು ಯಾವುವು?",
+      "reference_answer": "ಸಣ್ಣ ಕರುಳಿನ ಒಳಗೋಡೆಯಲ್ಲಿರುವ ಬೆರಳಿನಂತಹ ವಿಲ್ಲೈ ರಚನೆಗಳು ಆಹಾರ ಹೀರಿಕೊಳ್ಳುವ ಮೇಲ್ಮೈ ಪ್ರದೇಶವನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ.",
+      "gold_paragraph_id": "p_0183",
+      "retrieved_paragraph_id": "p_0187",
+      "retrieved_score": 0.175,
+      "retriever_hit1": false,
+      "retriever_hit3": false,
+      "no_rag": {
+        "answer": "ಸರಿ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಸರಿ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ದ್ಯುತಿಸ0ಶ್ಲೇಷಣೆಯು ನಡೆಯದ ರಾತ್ರಿ ಸಮಯದಲ್ಲಿ ಕಾರ್ಬನ್ ಡೈ ಆಕ್ಸೆಡ್",
+        "word_f1": 0.0,
+        "char3_f1": 0.043,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q15",
+      "topic": "ಜೀವ ಕ್ರಿಯೆಗಳು",
+      "question": "ಇಮ್ಮಡಿ ಪರಿಚಲನೆ ಎಂದರೇನು?",
+      "reference_answer": "ಕಶೇರುಕಗಳಲ್ಲಿ ರಕ್ತವು ಪ್ರತಿಯೊಂದು ಪರಿಚಲನೆಗೆ ಎರಡು ಬಾರಿ ಹೃದಯವನ್ನು ಹಾದುಹೋಗುವುದನ್ನು ಇಮ್ಮಡಿ ಪರಿಚಲನೆ ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0185",
+      "retrieved_paragraph_id": "p_0185",
+      "retrieved_score": 0.214,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಮಸೂರವನ್ನು ಪಾರದರ್ಶಕ ಗಾಜಿನ ವಸ್ತುಗಳಿಂದ ತಯಾರಿಸುತ್ತಾರೆ ಮತ್ತು ಅದು ವಕ್ರೀಭವನದ ಮೂಲಕ ಬೆಳಕನ್ನು ಹಾಯಿಸುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.092,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪಿಷ್ಟದ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಪಿಷ್ಟದ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q16",
+      "topic": "ಉಸಿರಾಟ",
+      "question": "ಕೀಟಗಳಲ್ಲಿ ಉಸಿರಾಟ ಕ್ರಿಯೆ ಯಾವ ಅಂಗದ ಮೂಲಕ ನಡೆಯುತ್ತದೆ?",
+      "reference_answer": "ಕೀಟಗಳಲ್ಲಿ ಶ್ವಾಸನಾಳಗಳ ಮೂಲಕ ಉಸಿರಾಟ ಕ್ರಿಯೆ ನಡೆಯುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0030",
+      "retrieved_paragraph_id": "p_0030",
+      "retrieved_score": 0.3094,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಕೋಕ್ ಅನ್ನು ಉಕ್ಕಿನ ಉತ್ಪಾದನೆ ಮತ್ತು ಅನೇಕ ಲೋಹಗಳ ಉದ್ಧರಣೆಯಲ್ಲಿ ಬಳಸುತ್ತಾರೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.078,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಶ್ವಾಸಕ್ರಿಯೆಯ ದರ ಕಡಿಮೆಯಾಗಿರುತ್ತದೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.306,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಶ್ವಾಸಕ್ರಿಯೆಯ ದರ ಕಡಿಮೆಯಾಗಿರುತ್ತದೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.306,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q17",
+      "topic": "ಉಸಿರಾಟ",
+      "question": "ವಿಶ್ರಾಂತ ಸ್ಥಿತಿಯಲ್ಲಿರುವ ವಯಸ್ಕ ವ್ಯಕ್ತಿಯಲ್ಲಿ ಪ್ರತಿ ನಿಮಿಷಕ್ಕೆ ಶ್ವಾಸಕ್ರಿಯೆಯ ಸಾಮಾನ್ಯ ವ್ಯಾಪ್ತಿ ಎಷ್ಟು?",
+      "reference_answer": "ವಿಶ್ರಾಂತ ಸ್ಥಿತಿಯಲ್ಲಿರುವ ವಯಸ್ಕ ವ್ಯಕ್ತಿಯಲ್ಲಿ ಪ್ರತಿ ನಿಮಿಷಕ್ಕೆ ಶ್ವಾಸಕ್ರಿಯೆಯ ಸಾಮಾನ್ಯ ವ್ಯಾಪ್ತಿ 15 ರಿಂದ 18 ಆಗಿರುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0030",
+      "retrieved_paragraph_id": "p_0030",
+      "retrieved_score": 0.6609,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "10ಶ್ಲೇಷಣೆಯು ನಡೆಯದ ರಾತ್ರಿ ಸಮಯದಲ್ಲಿ ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಬಿಡುಗಡೆಯು ಪ್ರಮುಖ ವಿನಿಮಯ ಚಟುವಟಿಕೆಯಾಗಿ ನಡೆಯುತ್ತಿರುತ್ತದೆ. ಸಣ್ಣ ಕರುಳಿನ ಒಳಗೋಡೆಗಳು ವಿಲ್ಲೈ ಗಳೆಂಬ ಅಸಂಖ್ಯಾತ ಬೆರಳಿನಂತಹ ರಚನೆಗಳನ್ನು ಹೊಂದಿದ್ದು ಅವು ಆಹಾರವನ್ನು ಹೀರಿಕೊಳ್ಳಲು ಬೇಕಾದ ಮೇಲ್ಮೆ ಪ್ರದೇಶವನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.101,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "18. ಜಲಾಶಯದಲ್ಲಿ ಶ್ವಾಸಕ್ರಿಯೆಯ ದರ ಕಡಿಮೆಯಾಗಿರುತ್ತದೆ",
+        "word_f1": 0.222,
+        "char3_f1": 0.29,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "18. ಜಲಾಶಯದಲ್ಲಿ ಶ್ವಾಸಕ್ರಿಯೆಯ ದರ ಕಡಿಮೆಯಾಗಿರುತ್ತದೆ",
+        "word_f1": 0.222,
+        "char3_f1": 0.29,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q18",
+      "topic": "ಉಸಿರಾಟ",
+      "question": "ನಿಶ್ವಾಸ ಎಂದರೇನು?",
+      "reference_answer": "ಕಾರ್ಬನ್ ಡೈ ಆಕ್ಸೈಡ್ ಹೇರಳವಾಗಿರುವ ಗಾಳಿಯನ್ನು ಶ್ವಾಸಕೋಶದಿಂದ ಹೊರಬಿಡುವುದಕ್ಕೆ ನಿಶ್ವಾಸ ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0042",
+      "retrieved_paragraph_id": "p_0042",
+      "retrieved_score": 0.22,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಚಂದ್ರನು ಭೂಮಿಯ ನೆರಳಿನಲ್ಲಿ ಚಲಿಸಿದಾಗ ಚಂದ್ರಗ್ರಹಣ ಉಂಟಾಗುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.016,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಶ್ವಾಸಕೋಶ",
+        "word_f1": 0.0,
+        "char3_f1": 0.146,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಶ್ವಾಸಕೋಶ",
+        "word_f1": 0.0,
+        "char3_f1": 0.146,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q19",
+      "topic": "ಅಂಗಾಂಶಗಳು",
+      "question": "ಸಸ್ಯದ ಎಲೆಗಳಲ್ಲಿ ತಯಾರಾದ ಆಹಾರವನ್ನು ಸಾಗಿಸುವ ಅಂಗಾಂಶ ಯಾವುದು?",
+      "reference_answer": "ಫ್ಲೋಯಂ ಅಂಗಾಂಶವು ಸಸ್ಯದ ಎಲೆಗಳಲ್ಲಿ ತಯಾರಾದ ಆಹಾರವನ್ನು ಸಾಗಿಸುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0169",
+      "retrieved_paragraph_id": "p_0169",
+      "retrieved_score": 0.3224,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಫ್ಲೋಯಂ",
+        "word_f1": 0.25,
+        "char3_f1": 0.14,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಫ್ಲೋಯಂ",
+        "word_f1": 0.25,
+        "char3_f1": 0.14,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಫ್ಲೋಯಂ",
+        "word_f1": 0.25,
+        "char3_f1": 0.14,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q20",
+      "topic": "ಅಂಗಾಂಶಗಳು",
+      "question": "ಎರಡು ಮೂಳೆಗಳನ್ನು ಪರಸ್ಪರ ಬಂಧಿಸುವ ಅಂಗಾಂಶ ಯಾವುದು?",
+      "reference_answer": "ಎರಡು ಮೂಳೆಗಳನ್ನು ಪರಸ್ಪರ ಬಂಧಿಸುವ ಅಂಗಾಂಶವನ್ನು ಅಸ್ಥಿರಜ್ಜು ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0176",
+      "retrieved_paragraph_id": "p_0176",
+      "retrieved_score": 0.274,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಹೃದಯ ಸ್ನಾಯುಗಳು ಜೀವಮಾನವಿಡೀ ಆಯಾಸಗೊಳ್ಳದೆ ಲಯಬದ್ಧವಾದ ಸಂಕುಚನ ಮತ್ತು ವಿಕಸನಗಳನ್ನು ತೋರುತ್ತವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.062,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಸ್ನಾಯು",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಸ್ನಾಯು",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q21",
+      "topic": "ಅಂಗಾಂಶಗಳು",
+      "question": "ಸ್ನಾಯುಗಳನ್ನು ಮೂಳೆಗಳಿಗೆ ಬಂಧಿಸುವ ಅಂಗಾಂಶದ ಹೆಸರೇನು?",
+      "reference_answer": "ಸ್ನಾಯುಗಳನ್ನು ಮೂಳೆಗಳಿಗೆ ಬಂಧಿಸುವ ಅಂಗಾಂಶವನ್ನು ಸ್ನಾಯುರಜ್ಜು ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0176",
+      "retrieved_paragraph_id": "p_0176",
+      "retrieved_score": 0.342,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಹೃದಯ ಸ್ನಾಯುಗಳು ಜೀವಮಾನವಿಡೀ ಆಯಾಸಗೊಳ್ಳದೆ ಲಯಬದ್ಧವಾದ ಸಂಕುಚನ ಮತ್ತು ವಿಕಸನಗಳನ್ನು ತೋರುತ್ತವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.154,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಹೃದಯ ಸ್ನಾಯುಗಳು ಜೀವಮಾನವಿಡೀ ಆಯಾಸಗೊಳ್ಳುವುದಿಲ್ಲ",
+        "word_f1": 0.0,
+        "char3_f1": 0.126,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಹೃದಯ ಸ್ನಾಯುಗಳು ಜೀವಮಾನವಿಡೀ ಆಯಾಸಗೊಳ್ಳುವುದಿಲ್ಲ",
+        "word_f1": 0.0,
+        "char3_f1": 0.126,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q22",
+      "topic": "ಅಂಗಾಂಶಗಳು",
+      "question": "ಸಸ್ಯದಲ್ಲಿನ ವಾಹಕ ಅಂಗಾಂಶಗಳು ಯಾವುವು ಮತ್ತು ಅವುಗಳ ಒಟ್ಟಾರೆ ರಚನೆಯನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+      "reference_answer": "ಕ್ಸೈಲಂ ಮತ್ತು ಫ್ಲೋಯಂ ಅಂಗಾಂಶಗಳು ಸಸ್ಯದ ವಾಹಕ ಅಂಗಾಂಶಗಳಾಗಿವೆ ಹಾಗೂ ಅವುಗಳ ಒಟ್ಟಾರೆ ರಚನೆಯನ್ನು ನಾಳಕೂರ್ಚ ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0169",
+      "retrieved_paragraph_id": "p_0169",
+      "retrieved_score": 0.2065,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "10]",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಸರಿ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಸರಿ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q23",
+      "topic": "ನಿಯಂತ್ರಣ",
+      "question": "ನಮಗೆ ಹಸಿವಾಗಿದೆ ಅಥವಾ ಹೊಟ್ಟೆ ತುಂಬಿದೆ ಎಂಬ ಭಾವನೆಯನ್ನು ಉಂಟುಮಾಡುವ ಮೆದುಳಿನ ಭಾಗ ಯಾವುದು?",
+      "reference_answer": "ಮುಮ್ಮೆದುಳು ನಮಗೆ ಹಸಿವಾಗಿದೆ ಅಥವಾ ಹೊಟ್ಟೆ ತುಂಬಿದೆ ಎಂಬ ಭಾವನೆಯನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0275",
+      "retrieved_paragraph_id": "p_0275",
+      "retrieved_score": 0.5369,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಎ) ಮೇಲಿನ ಎಲ್ಲವೂ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಎ) ಮೇಲಿನ ಎಲ್ಲವೂ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಎ) ಮೇಲಿನ ಎಲ್ಲವೂ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q24",
+      "topic": "ಸಂತಾನೋತ್ಪತ್ತಿ",
+      "question": "ಅಲೈಂಗಿಕ ಸಂತಾನೋತ್ಪತ್ತಿ ಎಂದರೇನು?",
+      "reference_answer": "ಒಂದೇ ಪೋಷಕ ಜೀವಿಯನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿರುವ ಸಂತಾನೋತ್ಪತ್ತಿಯನ್ನು ಅಲೈಂಗಿಕ ಸಂತಾನೋತ್ಪತ್ತಿ ಎನ್ನುತ್ತಾರೆ.",
+      "gold_paragraph_id": "p_0006",
+      "retrieved_paragraph_id": "p_0006",
+      "retrieved_score": 0.4021,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಕಾಯಜ ಸಂತಾನೋತ್ಪತ್ತಿ",
+        "word_f1": 0.182,
+        "char3_f1": 0.232,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಸಂತಾನೋತ್ಪತ್ತಿ",
+        "word_f1": 0.2,
+        "char3_f1": 0.242,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಸಂತಾನೋತ್ಪತ್ತಿ",
+        "word_f1": 0.2,
+        "char3_f1": 0.242,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q25",
+      "topic": "ಸಂತಾನೋತ್ಪತ್ತಿ",
+      "question": "ಅಮೀಬಾ ಯಾವ ಅಲೈಂಗಿಕ ವಿಧಾನದಿಂದ ಸಂತಾನೋತ್ಪತ್ತಿ ಮಾಡುತ್ತದೆ?",
+      "reference_answer": "ಅಮೀಬಾವು ದ್ವಿವಿದಳನ ವಿಧಾನದಿಂದ ತಮ್ಮ ದೇಹವನ್ನು ಎರಡು ಭಾಗಗಳಾಗಿ ವಿಭಜಿಸಿಕೊಂಡು ಸಂತಾನೋತ್ಪತ್ತಿ ಮಾಡುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0012",
+      "retrieved_paragraph_id": "p_0055",
+      "retrieved_score": 0.3235,
+      "retriever_hit1": false,
+      "retriever_hit3": false,
+      "no_rag": {
+        "answer": "ದ್ವಿವಿದಳನವು ಅಲೈಂಗಿಕ ಸಂತಾನೋತ್ಪತ್ತಿಯ ಒಂದು ಬಗೆ .",
+        "word_f1": 0.0,
+        "char3_f1": 0.317,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಕಾಯಜ ಸಂತಾನೋತ್ಪತ್ತಿ",
+        "word_f1": 0.167,
+        "char3_f1": 0.227,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಕಾಯಜ ಸಂತಾನೋತ್ಪತ್ತಿ",
+        "word_f1": 0.167,
+        "char3_f1": 0.227,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q26",
+      "topic": "ಸಂತಾನೋತ್ಪತ್ತಿ",
+      "question": "ಪರಾಗಸ್ಪರ್ಶ ಕ್ರಿಯೆ ಎಂದರೇನು?",
+      "reference_answer": "ಪರಾಗರೇಣುಗಳನ್ನು ಪುಂಕೇಸರದಿಂದ ಶಲಾಕೆಯ ಶಲಾಕಾಗ್ರಕ್ಕೆ ವರ್ಗಾಯಿಸುವ ಕ್ರಿಯೆಯೇ ಪರಾಗಸ್ಪರ್ಶವಾಗಿದೆ.",
+      "gold_paragraph_id": "p_0127",
+      "retrieved_paragraph_id": "p_0047",
+      "retrieved_score": 0.2868,
+      "retriever_hit1": false,
+      "retriever_hit3": false,
+      "no_rag": {
+        "answer": "ರೇಷ್ಮೆ ಗೂಡಿನಿಂದ ದಾರವನ್ನು ಹೊರತೆಗೆಯುವ ವಿಧಾನಕ್ಕೆ ರೇಷ್ಮೆಯ ನೂಲು ಸುತ್ತುವಿಕೆ ಎನ್ನುವರು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.069,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪರಾಗಸ್ಪರ್ಶ",
+        "word_f1": 0.0,
+        "char3_f1": 0.19,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಸರಿ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q27",
+      "topic": "ಸಂತಾನೋತ್ಪತ್ತಿ",
+      "question": "ಏಕಲಿಂಗಿ ಹೂವುಗಳಿಗೆ ಎರಡು ಉದಾಹರಣೆಗಳನ್ನು ಕೊಡಿ.",
+      "reference_answer": "ಪರಂಗಿ ಮತ್ತು ಕಲ್ಲಂಗಡಿ ಏಕಲಿಂಗಿ ಹೂವುಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ.",
+      "gold_paragraph_id": "p_0127",
+      "retrieved_paragraph_id": "p_0098",
+      "retrieved_score": 0.1946,
+      "retriever_hit1": false,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಸರಿ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ತಪ್ಪು",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ತಪ್ಪು",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q28",
+      "topic": "ಸೂಕ್ಷ್ಮಜೀವಿಗಳು",
+      "question": "ನೈಟ್ರೋಜನ್ ಸ್ಥಿರೀಕರಣ ಎಂದರೇನು?",
+      "reference_answer": "ವಾತಾವರಣದ ನೈಟ್ರೋಜನ್ ಅನ್ನು ಸಸ್ಯಗಳು ಬಳಸುವ ನೈಟ್ರೋಜನ್ ಸಂಯುಕ್ತಗಳಾಗಿ ಬದಲಾಯಿಸುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನೈಟ್ರೋಜನ್ ಸ್ಥಿರೀಕರಣ ಎನ್ನುತ್ತಾರೆ.",
+      "gold_paragraph_id": "p_0155",
+      "retrieved_paragraph_id": "p_0155",
+      "retrieved_score": 0.3982,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಪ್ರಾಣಿಗಳಿಗೆ ಮತ್ತು ಅವುಗಳ ನೈಸರ್ಗಿಕ ಆವಾಸಕ್ಕೆ ಧಕ್ಕೆಯಾಗದಂತೆ ವನ್ಯಜೀವಿಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಪ್ರದೇಶವೇ ವನ್ಯಜೀವಿಧಾಮವಾಗಿದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.108,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ನೈಟ್ರೋಜನ್ ಆಕ್ಸೈಡ್",
+        "word_f1": 0.143,
+        "char3_f1": 0.117,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ನೈಟ್ರೋಜನ್ ಆಕ್ಸೈಡ್",
+        "word_f1": 0.143,
+        "char3_f1": 0.117,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q29",
+      "topic": "ಸೂಕ್ಷ್ಮಜೀವಿಗಳು",
+      "question": "ಸಂಪರ್ಕದಿಂದ ಹರಡುವ ರೋಗಗಳಿಗೆ ಎರಡು ಉದಾಹರಣೆಗಳನ್ನು ತಿಳಿಸಿ.",
+      "reference_answer": "ಕಾಲರಾ, ಸಾಮಾನ್ಯ ಶೀತ, ಚಿಕನ್‌ಪಾಕ್ಸ್ ಮತ್ತು ಕ್ಷಯರೋಗ ಸಂಪರ್ಕದಿಂದ ಹರಡುವ ರೋಗಗಳಾಗಿವೆ.",
+      "gold_paragraph_id": "p_0151",
+      "retrieved_paragraph_id": "p_0151",
+      "retrieved_score": 0.2327,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ವಿದ್ಯುದ್ವಾರಗಳಲ್ಲಿ ಅನಿಲದ ಗುಳ್ಳೆಗಳು, ಲೋಹದ ನಿಕ್ಷೇಪ ಅಥವಾ ದ್ರಾವಣದ ಬಣ್ಣದಲ್ಲಿ ಬದಲಾವಣೆ ಕಾಣಿಸಬಹುದು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.014,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಸಿ) ಸಿಟ್ರಸ್",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಸಿ) ಸಿಟ್ರಸ್",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q30",
+      "topic": "ಸೂಕ್ಷ್ಮಜೀವಿಗಳು",
+      "question": "ಜಾಮ್ ಮತ್ತು ಜೆಲ್ಲಿಗಳನ್ನು ಸಂರಕ್ಷಿಸಲು ಏನನ್ನು ಬಳಸಲಾಗುತ್ತದೆ?",
+      "reference_answer": "ಜಾಮ್, ಜೆಲ್ಲಿ ಮತ್ತು ಹಣ್ಣಿನ ರಸಗಳನ್ನು ಸಂರಕ್ಷಿಸಲು ಸಕ್ಕರೆಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0145",
+      "retrieved_paragraph_id": "p_0145",
+      "retrieved_score": 0.1948,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ತಪ್ಪು",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ನೀರಿನ ತೊಟ್ಟದ ಬೆಚ್ಚೆಯ ಮೇಲೆ ಕೆಂಪು ಬೆಳಕನ್ನು ತಡೆಯಲು ಸಾಧ್ಯವಾಗುವುದು",
+        "word_f1": 0.0,
+        "char3_f1": 0.07,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ನೀರಿನ ತೊಟ್ಟದ ಬೆಚ್ಚೆಯ ಮೇಲೆ ಕೆಂಪು ಬೆಳಕನ್ನು ತಡೆಯಲು ಸಾಧ್ಯವಾಗುವುದು",
+        "word_f1": 0.0,
+        "char3_f1": 0.07,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q31",
+      "topic": "ಸಂರಕ್ಷಣೆ",
+      "question": "ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಎಂದರೇನು?",
+      "reference_answer": "ವನ್ಯಜೀವಿಗಳು ತಮ್ಮ ಆವಾಸ ಮತ್ತು ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ಬಳಸಿಕೊಂಡು ಬದುಕಲೆಂದೇ ಮೀಸಲಿರಿಸಿದ ಪ್ರದೇಶವನ್ನು ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಎನ್ನುತ್ತಾರೆ.",
+      "gold_paragraph_id": "p_0097",
+      "retrieved_paragraph_id": "p_0097",
+      "retrieved_score": 0.2018,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಪ್ರಾಣಿಗಳಿಗೆ ಮತ್ತು ಅವುಗಳ ನೈಸರ್ಗಿಕ ಆವಾಸಕ್ಕೆ ಧಕ್ಕೆಯಾಗದಂತೆ ವನ್ಯಜೀವಿಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಪ್ರದೇಶ.",
+        "word_f1": 0.174,
+        "char3_f1": 0.28,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಪ್ರಾಣಿಗಳಿಗೆ ಮತ್ತು ಅವುಗಳ ನೈಸರ್ಗಿಕ ಆವಾಸಕ್ಕೆ ಧಕ್ಕೆಯಾಗದಂತೆ ವನ್ಯಜೀವಿಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಪ್ರದೇಶವೇ ವನ್ಯಜೀವಿಧಾಮವಾಗಿದೆ.",
+        "word_f1": 0.167,
+        "char3_f1": 0.292,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಪ್ರಾಣಿಗಳಿಗೆ ಮತ್ತು ಅವುಗಳ ನೈಸರ್ಗಿಕ ಆವಾಸಕ್ಕೆ ಧಕ್ಕೆಯಾಗದಂತೆ ವನ್ಯಜೀವಿಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಪ್ರದೇಶವೇ ವನ್ಯಜೀವಿಧಾಮವಾಗಿದೆ.",
+        "word_f1": 0.167,
+        "char3_f1": 0.292,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q32",
+      "topic": "ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳು",
+      "question": "ಕುಟ್ಯತೆ ಎಂದರೇನು?",
+      "reference_answer": "ಲೋಹಗಳನ್ನು ಕುಟ್ಟಿ ತೆಳುವಾದ ಹಾಳೆಗಳನ್ನಾಗಿ ಮಾಡಬಹುದಾದ ಗುಣಕ್ಕೆ ಕುಟ್ಯತೆ ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0020",
+      "retrieved_paragraph_id": "p_0309",
+      "retrieved_score": 0.2437,
+      "retriever_hit1": false,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಉಷ್ಣವು ಅಧಿಕ ಉಷ್ಣತೆಯ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ಉಷ್ಣತೆಯ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ಉಷ್ಣತೆಯ ವಸ್ತುವಿಗೆ ವರ್ಗಾವಣೆಯಾಗುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ನಡುವಿನ ಎರಡು ಭೌತಿಕ ವ್ಯತ್ಯಾಸಗಳನ್ನು ತಿಳಿಸಿ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.157,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಶುಷ್ಕ ಒಗೆತಕ್ಕೆ ಆವಿಯಾಗಲು ಸಹಕ ಬಳಸುವರು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.106,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q33",
+      "topic": "ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳು",
+      "question": "ಉಷ್ಣತಾ ಮಾಪಕದಲ್ಲಿ ಬಳಸುವ ದ್ರವ ಲೋಹ ಯಾವುದು?",
+      "reference_answer": "ಉಷ್ಣತಾ ಮಾಪಕದಲ್ಲಿ ಪಾದರಸ ಎಂಬ ದ್ರವ ಲೋಹವನ್ನು ಬಳಸುತ್ತಾರೆ.",
+      "gold_paragraph_id": "p_0018",
+      "retrieved_paragraph_id": "p_0018",
+      "retrieved_score": 0.2407,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಉಷ್ಣವು ತೇವಾಂಶ ಮತ್ತು ಆಮ್ಲಗಳಿಂದ ನಶಿಸುವುದನ್ನು ಸಂಕ್ಷಾರಣ ಎನ್ನುವರು; ಬಣ್ಣ ಹಚ್ಚುವುದು, ಎಣ್ಣೆ ಹಚ್ಚುವುದು ಮತ್ತು ಗ್ಯಾಲ್ವನೀಕರಣದಿಂದ ತಡೆಗಟ್ಟಬಹುದು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.063,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಲೋಹವು ತೇವಾಂಶ ಮತ್ತು ಆಮ್ಲಗಳಿಂದ ನಶಿಸುವುದನ್ನು ಸಂಕ್ಷಾರಣ ಎನ್ನುವರು; ಬಣ್ಣ ಹಚ್ಚುವುದು, ಎಣ್ಣೆ ಹಚ್ಚುವುದು ಮತ್ತು ಗ್ಯಾಲ್ವನೀಕರಣದಿಂದ ತಡೆಗಟ್ಟಬಹುದು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.063,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಲೋಹವು ತೇವಾಂಶ ಮತ್ತು ಆಮ್ಲಗಳಿಂದ ನಶಿಸುವುದನ್ನು ಸಂಕ್ಷಾರಣ ಎನ್ನುವರು; ಬಣ್ಣ ಹಚ್ಚುವುದು, ಎಣ್ಣೆ ಹಚ್ಚುವುದು ಮತ್ತು ಗ್ಯಾಲ್ವನೀಕರಣದಿಂದ ತಡೆಗಟ್ಟಬಹುದು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.063,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q34",
+      "topic": "ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳು",
+      "question": "ರಾಕೆಟ್‌ಗಳ ಇಂಧನವಾಗಿ ಬಳಸುವ ಅಲೋಹ ಯಾವುದು?",
+      "reference_answer": "ದ್ರವ ಹೈಡ್ರೋಜನ್ ಅನ್ನು ರಾಕೆಟ್‌ಗಳ ಇಂಧನವಾಗಿ ಉಪಯೋಗಿಸುತ್ತಾರೆ.",
+      "gold_paragraph_id": "p_0018",
+      "retrieved_paragraph_id": "p_0217",
+      "retrieved_score": 0.2294,
+      "retriever_hit1": false,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಲೋಹಗಳು ಹೊಳಪು, ಕುಟ್ಯತೆ ಮತ್ತು ವಿದ್ಯುತ್ ವಾಹಕತ್ವ ಹೊಂದಿದ್ದರೆ, ಅಲೋಹಗಳಿಗೆ ಹೊಳಪು ಇಲ್ಲ ಮತ್ತು ಅವು ಸಾಮಾನ್ಯವಾಗಿ ವಿದ್ಯುತ್ ಅವಾಹಕಗಳಾಗಿವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.052,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಕಲ್ಲಿದ್ದಲು ಡಾಂಬರನ್ನು ಸಂಶ್ಲೇಷಿತ ರಂಗುಗಳು, ಔಷಧಗಳು, ಸ್ಫೋಟಕಗಳು, ಪ್ಲಾಸ್ಟಿಕ್ ಮತ್ತು ಬಣ್ಣಗಳ ತಯಾರಿಕೆಯಲ್ಲಿ ಬಳಸುತ್ತಾರೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.127,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "a) ರವರ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q35",
+      "topic": "ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳು",
+      "question": "ಅಲ್ಯೂಮಿನಿಯಂ ಗಾಳಿಯಲ್ಲಿ ಸುಲಭವಾಗಿ ನಶಿಸುವಿಕೆಗೆ ಒಳಗಾಗದಿರಲು ಕಾರಣವೇನು?",
+      "reference_answer": "ಅಲ್ಯೂಮಿನಿಯಂ ಮೇಲೆ ಅಲ್ಯೂಮಿನಿಯಂ ಆಕ್ಸೈಡ್ (Al2O3) ರಕ್ಷಣಾ ಪದರು ನಿರ್ಮಾಣವಾಗುವುದರಿಂದ ಅದು ಗಾಳಿ ಮತ್ತು ನೀರಿನೊಂದಿಗೆ ಮತ್ತಷ್ಟು ವರ್ತಿಸುವುದಿಲ್ಲ.",
+      "gold_paragraph_id": "p_0240",
+      "retrieved_paragraph_id": "p_0240",
+      "retrieved_score": 0.1466,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಉಷ್ಣವು ಅಧಿಕ ಉಷ್ಣತೆಯ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ಉಷ್ಣತೆಯ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ಉಷ್ಣತೆಯ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ಉಷ್ಣತೆಯ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ಆರ್ದ್ರತೆಯಂತಹ ಅನಾನುಕೂಲಕರ ಪರಿಸ್ಥಿತಿಯನ್ನು ಎದುರಿಸಲು ಬೀಜಕವು ಗಟ್ಟಿಯಾದ ರಕ್ಷಣಾ ಕವಚವನ್ನು ಹೊಂದಿರುತ್ತದೆ.",
+        "word_f1": 0.054,
+        "char3_f1": 0.074,
+        "rep_loop": true
+      },
+      "rag": {
+        "answer": "a)ಸೀಸ ಮತ್ತು ಕುರಿಯುವಿಕೆ",
+        "word_f1": 0.111,
+        "char3_f1": 0.046,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "a)ಸೀಸ ಮತ್ತು ಕುರಿಯುವಿಕೆ",
+        "word_f1": 0.111,
+        "char3_f1": 0.046,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q36",
+      "topic": "ಆಮ್ಲಗಳು ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳು",
+      "question": "ಆಮ್ಲಗಳು ನೀಲಿ ಲಿಟ್ಮಸ್ ಕಾಗದವನ್ನು ಯಾವ ಬಣ್ಣಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತವೆ?",
+      "reference_answer": "ಆಮ್ಲಗಳು ನೀಲಿ ಲಿಟ್ಮಸ್ ಕಾಗದವನ್ನು ಕೆಂಪು ಬಣ್ಣಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತವೆ.",
+      "gold_paragraph_id": "p_0457",
+      "retrieved_paragraph_id": "p_0458",
+      "retrieved_score": 0.1677,
+      "retriever_hit1": false,
+      "retriever_hit3": false,
+      "no_rag": {
+        "answer": "ಲೋಹವು ತೇವಾಂಶ ಮತ್ತು ಆಮ್ಲಗಳಿಂದ ನಶಿಸುವುದನ್ನು ಸಂಕ್ಷಾರಣ ಎನ್ನುವರು; ಬಣ್ಣ ಹಚ್ಚುವುದು, ಎಣ್ಣೆ ಹಚ್ಚುವುದು ಮತ್ತು ಗ್ಯಾಲ್ವನೀಕರಣದಿಂದ ತಡೆಗಟ್ಟಬಹುದು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.12,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಲೋಹವು ತೇವಾಂಶ ಮತ್ತು ಆಮ್ಲಗಳಿಂದ ನಶಿಸುವುದನ್ನು ಸಂಕ್ಷಾರಣ ಎನ್ನುವರು; ಬಣ್ಣ ಹಚ್ಚುವುದು, ಎಣ್ಣೆ ಹಚ್ಚುವುದು ಮತ್ತು ಗ್ಯಾಲ್ವನೀಕರಣದಿಂದ ತಡೆಗಟ್ಟಬಹುದು.",
+        "word_f1": 0.0,
+        "char3_f1": 0.12,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಪ್ರೋಟೀನ್‌ಗಳು ಪೆಪ್ಟೈಡ್ ಬಂಧಗಳಿಂದ ಸೇರಿಸಲ್ಪಟ್ಟ ಅಮೀನೋ ಆಮ್ಲಗಳಿಂದ ರಚಿತವಾಗಿವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.106,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q37",
+      "topic": "ಆಮ್ಲಗಳು ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳು",
+      "question": "ಆಲ್ಕೋಹಾಲ್ ಮತ್ತು ಗ್ಲೂಕೋಸ್ ದ್ರಾವಣಗಳು ಆಮ್ಲೀಯ ಗುಣಗಳನ್ನು ಏಕೆ ಪ್ರದರ್ಶಿಸುವುದಿಲ್ಲ?",
+      "reference_answer": "ಆಲ್ಕೋಹಾಲ್ ಮತ್ತು ಗ್ಲೂಕೋಸ್ ದ್ರಾವಣಗಳು ನೀರಿನಲ್ಲಿ ಹೈಡ್ರೋಜನ್ (H+) ಅಯಾನುಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡದ ಕಾರಣ ಅವು ಆಮ್ಲೀಯ ಗುಣಗಳನ್ನು ಪ್ರದರ್ಶಿಸುವುದಿಲ್ಲ.",
+      "gold_paragraph_id": "p_0210",
+      "retrieved_paragraph_id": "p_0210",
+      "retrieved_score": 0.46,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಬೆಳಕಿನ ಕಿರಣವು ಒಂದು ಮಾಧ್ಯಮದಿಂದ ಮತ್ತೊಂದು ಮಾಧ್ಯಮವನ್ನು ಪ್ರವೇಶಿಸಿದಾಗ, ಪ್ರತಿಫಲಕವು ಮೇಲ್ಮೈಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದು ಅದೇ ಮಾಧ್ಯಮಕ್ಕೆ ಮರಳುತ್ತದೆ. ಈ ವಿದ್ಯಮಾನವನ್ನು ಬೆಳಕಿನ ಪ್ರತಿಫಲನ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.09,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಆಮ್ಲೀಯ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲೀಯ ದ್ರಾವಣದಲ್ಲಿ ಲಿಟ್ ನ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತದೆ",
+        "word_f1": 0.174,
+        "char3_f1": 0.178,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಆಮ್ಲೀಯ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲೀಯ ದ್ರಾವಣದಲ್ಲಿ ಲಿಟ್ ನ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತದೆ",
+        "word_f1": 0.174,
+        "char3_f1": 0.178,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q38",
+      "topic": "ಆಮ್ಲಗಳು ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳು",
+      "question": "ಪ್ರತ್ಯಾಮ್ಲಗಳು ಲಿಟ್ಮಸ್ ಕಾಗದ ಮತ್ತು ಫಿನಾಲ್ಫ್ತಲೀನ್‌ಗಳಲ್ಲಿ ಯಾವ ಬಣ್ಣವನ್ನು ನೀಡುತ್ತವೆ?",
+      "reference_answer": "ಪ್ರತ್ಯಾಮ್ಲಗಳು ಲಿಟ್ಮಸ್ ಅನ್ನು ನೀಲಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿಸುತ್ತವೆ ಮತ್ತು ಫಿನಾಲ್ಫ್ತಲೀನ್‌ನಲ್ಲಿ ಗುಲಾಬಿ ಕೆಂಪು ಬಣ್ಣವನ್ನು ನೀಡುತ್ತವೆ.",
+      "gold_paragraph_id": "p_0507",
+      "retrieved_paragraph_id": "p_0458",
+      "retrieved_score": 0.2207,
+      "retriever_hit1": false,
+      "retriever_hit3": false,
+      "no_rag": {
+        "answer": "ಪ್ರೋಟೀನ್‌ಗಳು ಪೆಪ್ಟೈಡ್ ಬಂಧಗಳಿಂದ ಸೇರಿಸಲ್ಪಟ್ಟ ಅಮೀನೋ ಆಮ್ಲಗಳಿಂದ ರಚಿತವಾಗಿವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.086,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಲಿಟ್ಮಸ್ ಅಂಕ",
+        "word_f1": 0.143,
+        "char3_f1": 0.11,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಆಮ್ಲೀಯ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲೀಯ ದ್ರಾವಣದಲ್ಲಿ ಲಿಟ್ಮಸ್ ಅಲ್ಲ",
+        "word_f1": 0.222,
+        "char3_f1": 0.264,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q39",
+      "topic": "ಆಮ್ಲಗಳು ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳು",
+      "question": "ಪ್ಲಾಸ್ಟರ್ ಆಫ್ ಪ್ಯಾರಿಸ್ ಅನ್ನು ತೇವಾಂಶ ನಿರೋಧಕ ಸಂಗ್ರಾಹಕದಲ್ಲಿ ಏಕೆ ಇಡಬೇಕು?",
+      "reference_answer": "ತೇವಾಂಶದೊಂದಿಗೆ ಮಿಶ್ರಗೊಂಡರೆ ಪ್ಲಾಸ್ಟರ್ ಆಫ್ ಪ್ಯಾರಿಸ್ ಗಟ್ಟಿಯಾದ ಜಿಪ್ಸಂ ಆಗಿ ಬದಲಾಗುವುದರಿಂದ ಅದನ್ನು ತೇವಾಂಶ ನಿರೋಧಕ ಸಂಗ್ರಾಹಕದಲ್ಲಿ ಇಡಬೇಕು.",
+      "gold_paragraph_id": "p_0209",
+      "retrieved_paragraph_id": "p_0209",
+      "retrieved_score": 0.5269,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಘರ್ಷಣಾ ಬಲದ ದಿಕ್ಕು ಯಾವಾಗಲೂ ಚಲನೆಯ ವಿರುದ್ದ ದಿಕ್ಕಿನಲ್ಲಿರುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.025,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಆಮ್ಲೀಯ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲೀಯ ದ್ರಾವಣ",
+        "word_f1": 0.0,
+        "char3_f1": 0.029,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಆಮ್ಲೀಯ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲೀಯ ದ್ರಾವಣ",
+        "word_f1": 0.0,
+        "char3_f1": 0.029,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q40",
+      "topic": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳು",
+      "question": "ಸರಿದೂಗಿಸಿದ ರಾಸಾಯನಿಕ ಸಮೀಕರಣ ಎಂದರೇನು?",
+      "reference_answer": "ಉತ್ಪನ್ನಗಳಲ್ಲಿರುವ ಧಾತುಗಳ ಒಟ್ಟು ರಾಶಿಯು ಪ್ರತಿವರ್ತಕದಲ್ಲಿರುವ ಧಾತುಗಳ ಒಟ್ಟು ರಾಶಿಗೆ ಸಮನಾಗಿರುವ ರಾಸಾಯನಿಕ ಸಮೀಕರಣವೇ ಸರಿದೂಗಿಸಿದ ಸಮೀಕರಣವಾಗಿದೆ.",
+      "gold_paragraph_id": "p_0085",
+      "retrieved_paragraph_id": "p_0085",
+      "retrieved_score": 0.4159,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ ರಾಶಿಯನ್ನು ಸೃಷ್ಟಿಸುವುದಾಗಲೀ, ಲಯಗೊಳಿಸುವುದರಿಂದ ಆಗುವ ವಸ್ತುವಿನ ಚಲನೆಯನ್ನು ವಿರೋಧಿಸುತ್ತದೆ.",
+        "word_f1": 0.091,
+        "char3_f1": 0.136,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ ರಾಶಿಯನ್ನು ಸೃಷ್ಟಿಸುವುದಾಗಲೀ, ಲಯಗೊಳಿಸುವುದಾಗಲೀ ಸಾಧ್ಯವಿಲ್ಲ.",
+        "word_f1": 0.105,
+        "char3_f1": 0.154,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಲ್ಲಿ ರಾಶಿಯನ್ನು ಸೃಷ್ಟಿಸುವುದಾಗಲೀ, ಲಯಗೊಳಿಸುವುದಾಗಲೀ ಸಾಧ್ಯವಿಲ್ಲ.",
+        "word_f1": 0.105,
+        "char3_f1": 0.154,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q41",
+      "topic": "ಕಲ್ಲಿದ್ದಲು ಮತ್ತು ಪೆಟ್ರೋಲಿಯಂ",
+      "question": "ಬರಿದಾಗದ ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಎರಡು ಉದಾಹರಣೆಗಳನ್ನು ಕೊಡಿ.",
+      "reference_answer": "ಸೌರಬೆಳಕು ಮತ್ತು ಗಾಳಿ ಬರಿದಾಗದ ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಉದಾಹರಣೆಗಳಾಗಿವೆ.",
+      "gold_paragraph_id": "p_0215",
+      "retrieved_paragraph_id": "p_0227",
+      "retrieved_score": 0.2925,
+      "retriever_hit1": false,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಆಳವು ಹೆಚ್ಚಿದಂತೆ ಒತ್ತಡ ಹೆಚ್ಚಾಗುತ್ತದೆ ಮತ್ತು ಎತ್ತರವು ಹೆಚ್ಚಿದಂತೆ ಒತ್ತಡ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+        "word_f1": 0.125,
+        "char3_f1": 0.046,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ನಿಸರ್ಗದಲ್ಲಿ ಅಪರಿಮಿತ ಪ್ರಮಾಣದಲ್ಲಿವೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.069,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಕಲ್ಲಿದ್ದಲು ಡಾಂಬರನ್ನು ಸಂಶ್ಲೇಷಿತ ರಂಗುಗಳು, ಔಷಧಗಳು, ಸ್ಫೋಟಕಗಳು, ಪ್ಲಾಸ್ಟಿಕ್ ಮತ್ತು ಬಣ್ಣಗಳ ತಯಾರಿಕೆಯಲ್ಲಿ ಬಳಸುತ್ತಾರೆ.",
+        "word_f1": 0.111,
+        "char3_f1": 0.039,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q42",
+      "topic": "ಕಲ್ಲಿದ್ದಲು ಮತ್ತು ಪೆಟ್ರೋಲಿಯಂ",
+      "question": "CNG ಯನ್ನು ವಿಸ್ತರಿಸಿ ಬರೆಯಿರಿ.",
+      "reference_answer": "CNG ಎಂದರೆ ಸಂಕುಚಿತ ನೈಸರ್ಗಿಕ ಅನಿಲ.",
+      "gold_paragraph_id": "p_0225",
+      "retrieved_paragraph_id": "p_0221",
+      "retrieved_score": 0.2122,
+      "retriever_hit1": false,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಕೋಕ್ ಅನ್ನು ಉಕ್ಕಿನ ಉತ್ಪಾದನೆ ಮತ್ತು ಅನೇಕ ಲೋಹಗಳ ಉದ್ಧರಣೆಯಲ್ಲಿ ಬಳಸುತ್ತಾರೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "A) ಅಲ್ಬೀಸನ್",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಕೋಕ್ ಅನ್ನು ಉಕ್ಕಿನ ಉತ್ಪಾದನೆ ಮತ್ತು ಅನೇಕ ಲೋಹಗಳ ಉದ್ಧರಣೆಯಲ್ಲಿ ಬಳಸುತ್ತಾರೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q43",
+      "topic": "ಕಾರ್ಬನ್",
+      "question": "ಸಾಬೂನಿನ ಅಣುಗಳು ನೀರು ಮತ್ತು ಎಣ್ಣೆಯೊಂದಿಗೆ ವರ್ತಿಸಿದಾಗ ಉಂಟಾಗುವ ರಚನೆಗಳ ಹೆಸರೇನು?",
+      "reference_answer": "ಸಾಬೂನಿನ ಅಣುಗಳು ನೀರು ಮತ್ತು ಎಣ್ಣೆಯೊಂದಿಗೆ ವರ್ತಿಸಿ ಮಿಸಲ್‌ಗಳೆಂಬ ರಚನೆಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತವೆ.",
+      "gold_paragraph_id": "p_0004",
+      "retrieved_paragraph_id": "p_0004",
+      "retrieved_score": 0.3007,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಪ್ರೋಟೀನ್‌ಗಳು ಪೆಪ್ಟೈಡ್ ಬಂಧಗಳಿಂದ ಸೇರಿಸಲ್ಪಟ್ಟ ಅಮೀನೋ ಆಮ್ಲಗಳಿಂದ ರಚಿತವಾಗಿವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.075,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಎ) ಪುರುಷ ಲಿಂಗಾಣುಗಳನ್ನು ಉತ್ಪತ್ತಿ ಮಾಡುತ್ತದೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.259,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಎ) ಪುರುಷ ಲಿಂಗಾಣುಗಳನ್ನು ಉತ್ಪತ್ತಿ ಮಾಡುತ್ತದೆ",
+        "word_f1": 0.0,
+        "char3_f1": 0.259,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q44",
+      "topic": "ಬೆಳಕು",
+      "question": "ಪ್ರತಿಫಲಿಸುವ ಮೇಲ್ಮೈ ಉಬ್ಬಾಗಿದ್ದರೆ ಆ ದರ್ಪಣವನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+      "reference_answer": "ಪ್ರತಿಫಲಿಸುವ ಮೇಲ್ಮೈ ಉಬ್ಬಾಗಿದ್ದರೆ ಅದನ್ನು ಪೀನ ದರ್ಪಣ ಎನ್ನುವರು.",
+      "gold_paragraph_id": "p_0290",
+      "retrieved_paragraph_id": "p_0290",
+      "retrieved_score": 0.3118,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಮಸೂರವನ್ನು ಪಾರದರ್ಶಕ ಗಾಜಿನ ವಸ್ತುಗಳಿಂದ ತಯಾರಿಸುತ್ತಾರೆ ಮತ್ತು ಅದು ವಕ್ರೀಭವನದ ಮೂಲಕ ಬೆಳಕನ್ನು ಹಾಯಿಸುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.104,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಸಮತಲ ದರ್ಪಣದಲ್ಲಿ ಮಿಥ್ಯ ಪ್ರತಿಬಿಂಬ ಹಾಗೂ ನಿಮ್ನ ದರ್ಪಣದಲ್ಲಿ ಸತ್ಯ ಪ್ರತಿಬಿಂಬ ಉಂಟಾಗುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.133,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಸಮತಲ ದರ್ಪಣದಲ್ಲಿ ಮಿಥ್ಯ ಪ್ರತಿಬಿಂಬ ಹಾಗೂ ನಿಮ್ನ ದರ್ಪಣದಲ್ಲಿ ಸತ್ಯ ಪ್ರತಿಬಿಂಬ ಉಂಟಾಗುತ್ತದೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.133,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q45",
+      "topic": "ಬೆಳಕು",
+      "question": "ಬೆಳಕು ಕಡಿಮೆ ಸಾಂದ್ರ ಮಾಧ್ಯಮದಿಂದ ಅಧಿಕ ಸಾಂದ್ರ ಮಾಧ್ಯಮಕ್ಕೆ ದಾಟುವಾಗ ಹೇಗೆ ವಕ್ರೀಭವಿಸುತ್ತದೆ?",
+      "reference_answer": "ಬೆಳಕು ಕಡಿಮೆ ಸಾಂದ್ರ ಮಾಧ್ಯಮದಿಂದ ಅಧಿಕ ಸಾಂದ್ರ ಮಾಧ್ಯಮಕ್ಕೆ ದಾಟುವಾಗ ಲಂಬದ (ನಾರ್ಮಲ್) ಕಡೆಗೆ ಬಾಗಿ ವಕ್ರೀಭವಿಸುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0661",
+      "retrieved_paragraph_id": "p_0661",
+      "retrieved_score": 0.5796,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಬೆಳಕಿನ ಕಿರಣವು ಒಂದು ಮೇಲ್ಮೈಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದು ಅದೇ ಮಾಧ್ಯಮಕ್ಕೆ ಮರಳುವುದನ್ನು ಬೆಳಕಿನ ಪ್ರತಿಫಲನ ಎನ್ನುತ್ತಾರೆ.",
+        "word_f1": 0.08,
+        "char3_f1": 0.139,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಬೆಳಕಿನ ಕಿರಣವು ಒಂದು ಮೇಲ್ಮೈಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದು ಅದೇ ಮಾಧ್ಯಮಕ್ಕೆ ಮರಳುವುದನ್ನು ಬೆಳಕಿನ ಪ್ರತಿಫಲನ ಎನ್ನುತ್ತಾರೆ.",
+        "word_f1": 0.08,
+        "char3_f1": 0.139,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಬೆಳಕಿನ ಕಿರಣವು ಒಂದು ಮೇಲ್ಮೈಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದು ಅದೇ ಮಾಧ್ಯಮಕ್ಕೆ ಮರಳುವುದನ್ನು ಬೆಳಕಿನ ಪ್ರತಿಫಲನ ಎನ್ನುತ್ತಾರೆ.",
+        "word_f1": 0.08,
+        "char3_f1": 0.139,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q46",
+      "topic": "ಶಬ್ದ",
+      "question": "ಮಾನವನ ಕಿವಿಯ ಶಬ್ದ ಸಂವೇದನೆಯ ಆವೃತ್ತಿಯ ವ್ಯಾಪ್ತಿ ಎಷ್ಟು?",
+      "reference_answer": "ಮಾನವನ ಶಬ್ದ ಸಂವೇದನೆಯ ಆವೃತ್ತಿಯ ವ್ಯಾಪ್ತಿ 20 Hz ರಿಂದ 20,000 Hz ಆಗಿದೆ.",
+      "gold_paragraph_id": "p_0157",
+      "retrieved_paragraph_id": "p_0157",
+      "retrieved_score": 0.5562,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "20 Hz",
+        "word_f1": 0.286,
+        "char3_f1": 0.073,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಅಹಿತಕರ ಶಬ್ದವನ್ನು ಗದ್ದಲ ಎನ್ನುತ್ತೇವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.072,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಅಹಿತಕರ ಶಬ್ದವನ್ನು ಗದ್ದಲ ಎನ್ನುತ್ತೇವೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.072,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q47",
+      "topic": "ಶಬ್ದ",
+      "question": "ಕಿವಿಯ ಯಾವ ಭಾಗವು ಶಬ್ದದ ಕಂಪನವನ್ನು ಗ್ರಹಿಸುತ್ತದೆ?",
+      "reference_answer": "ಕಿವಿಯ ತಮಟೆಯು ಶಬ್ದದ ಕಂಪನವನ್ನು ಗ್ರಹಿಸುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0157",
+      "retrieved_paragraph_id": "p_0157",
+      "retrieved_score": 0.4452,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಶಬ್ದ ತರಂಗದಲ್ಲಿ ಮಾಧ್ಯಮದ ಕಣಗಳು ಪ್ರಸರಣ ದಿಕ್ಕಿನಲ್ಲೇ ಹಿಂದಕ್ಕೂ ಮುಂದಕ್ಕೂ ಚಲಿಸುವುದರಿಂದ ಅದನ್ನು ನೀಳ ತರಂಗ ಎನ್ನುತ್ತಾರೆ.",
+        "word_f1": 0.0,
+        "char3_f1": 0.109,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಗದ್ದಲ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಗದ್ದಲ",
+        "word_f1": 0.0,
+        "char3_f1": 0.0,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q48",
+      "topic": "ಬಲ ಮತ್ತು ಒತ್ತಡ",
+      "question": "ಮೊಂಡಾದ ಚಾಕುವಿನಿಂದ ತರಕಾರಿಗಳನ್ನು ಕತ್ತರಿಸುವುದು ಏಕೆ ಕಷ್ಟ?",
+      "reference_answer": "ಮೊಂಡಾದ ಚಾಕುವಿನ ಸಂಪರ್ಕ ವಿಸ್ತೀರ್ಣವು ಹೆಚ್ಚಿರುವುದರಿಂದ ಒತ್ತಡ ಕಡಿಮೆಯಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ತರಕಾರಿ ಕತ್ತರಿಸಲು ಹೆಚ್ಚು ಬಲ ಪ್ರಯೋಗಿಸಬೇಕಾಗುತ್ತದೆ.",
+      "gold_paragraph_id": "p_0103",
+      "retrieved_paragraph_id": "p_0103",
+      "retrieved_score": 0.3883,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಒತ್ತಡ ಕಡಿಮೆಯಾಗುತ್ತದೆ",
+        "word_f1": 0.267,
+        "char3_f1": 0.26,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಒತ್ತಡ",
+        "word_f1": 0.143,
+        "char3_f1": 0.051,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಒತ್ತಡ",
+        "word_f1": 0.143,
+        "char3_f1": 0.051,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q49",
+      "topic": "ಕೆಲಸ ಮತ್ತು ಶಕ್ತಿ",
+      "question": "ವಿಜ್ಞಾನದಲ್ಲಿ ಕೆಲಸದ ವ್ಯಾಖ್ಯಾನ ಮತ್ತು ಅದರ SI ಏಕಮಾನ ಯಾವುದು?",
+      "reference_answer": "ಬಲ ಮತ್ತು ಸ್ಥಳಾಂತರದ ಗುಣಲಬ್ಧವನ್ನು ಕೆಲಸ ಎನ್ನುತ್ತಾರೆ ಮತ್ತು ಅದರ SI ಏಕಮಾನ ಜೂಲ್ ಆಗಿದೆ.",
+      "gold_paragraph_id": "p_0139",
+      "retrieved_paragraph_id": "p_0139",
+      "retrieved_score": 0.1882,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಬಲ ಪ್ರಯೋಗಿಸಿದಾಗ ಕಾಯವು ಚಲಿಸದೇ ಇದ್ದರೆ ನಡೆದ ಕೆಲಸ ಶೂನ್ಯವಾಗಿರುತ್ತದೆ.",
+        "word_f1": 0.2,
+        "char3_f1": 0.083,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಚಲನೆಯಲ್ಲಿರುವ ಕಾಯವು ಹೊಂದಿರುವ ಶಕ್ತಿಯನ್ನು ಚಲನ ಶಕ್ತಿ ಎನ್ನುತ್ತಾರೆ.",
+        "word_f1": 0.105,
+        "char3_f1": 0.185,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಚಲನೆಯಲ್ಲಿರುವ ಕಾಯವು ಹೊಂದಿರುವ ಶಕ್ತಿಯನ್ನು ಚಲನ ಶಕ್ತಿ ಎನ್ನುತ್ತಾರೆ.",
+        "word_f1": 0.105,
+        "char3_f1": 0.185,
+        "rep_loop": false
+      }
+    },
+    {
+      "id": "q50",
+      "topic": "ಸೌರಮಂಡಲ",
+      "question": "ಸೌರಮಂಡಲದ ಅತಿ ಚಿಕ್ಕ ಮತ್ತು ಅತಿ ದೊಡ್ಡ ಗ್ರಹಗಳು ಯಾವುವು?",
+      "reference_answer": "ಸೌರಮಂಡಲದಲ್ಲಿ ಬುಧ ಗ್ರಹ ಅತಿ ಚಿಕ್ಕ ಗ್ರಹವಾಗಿದ್ದು, ಗುರು ಗ್ರಹವು ಅತಿ ದೊಡ್ಡ ಗ್ರಹವಾಗಿದೆ.",
+      "gold_paragraph_id": "p_1029",
+      "retrieved_paragraph_id": "p_1029",
+      "retrieved_score": 0.2555,
+      "retriever_hit1": true,
+      "retriever_hit3": true,
+      "no_rag": {
+        "answer": "ಗ್ರಹಗಳು ಸೂರ್ಯನ ಸುತ್ತ ಪರಿಭ್ರಮಿಸಲು ಕಾರಣವಾದ ಬಲ ಯಾವುದು?",
+        "word_f1": 0.0,
+        "char3_f1": 0.036,
+        "rep_loop": false
+      },
+      "rag": {
+        "answer": "ಗ್ರಹಗಳು ಸೂರ್ಯನ ಸುತ್ತ ಪರಿಭ್ರಮಿಸಲು",
+        "word_f1": 0.0,
+        "char3_f1": 0.043,
+        "rep_loop": false
+      },
+      "oracle": {
+        "answer": "ಗ್ರಹಗಳು ಸೂರ್ಯನ ಸುತ್ತ ಪರಿಭ್ರಮಿಸಲು",
+        "word_f1": 0.0,
+        "char3_f1": 0.043,
+        "rep_loop": false
+      }
+    }
+  ]
+}
