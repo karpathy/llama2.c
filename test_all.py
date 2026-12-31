@@ -10,6 +10,7 @@ import subprocess
 
 import torch
 from model import ModelArgs, Transformer
+from export import legacy_export, version1_export, version2_export
 from tokenizer import Tokenizer
 
 # -----------------------------------------------------------------------------
@@ -39,6 +40,20 @@ expected_stdout = b'Once upon a time, there was a little girl named Lily. She lo
 
 # -----------------------------------------------------------------------------
 # actual tests
+
+@pytest.mark.parametrize("exporter", [legacy_export, version1_export, version2_export])
+def test_export_norm_eps(exporter, tmp_path):
+    args = ModelArgs(dim=8, n_layers=1, n_heads=1, n_kv_heads=1,
+                     vocab_size=8, hidden_dim=8, max_seq_len=8)
+    path = tmp_path / "model.bin"
+    exporter(Transformer(args), path)
+    checkpoint = path.read_bytes()
+    assert checkpoint
+
+    args.norm_eps = 0.1
+    with pytest.raises(ValueError, match="norm_eps"):
+        exporter(Transformer(args), path)
+    assert path.read_bytes() == checkpoint
 
 def test_runc():
     """ Forwards a model against a known-good desired outcome in run.c for 200 steps"""

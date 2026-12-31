@@ -31,6 +31,11 @@ from model import ModelArgs, Transformer
 # -----------------------------------------------------------------------------
 # common utilities
 
+def validate_norm_eps(model):
+    # The binary headers omit norm_eps. Both run.c and runq.c use 1e-5f.
+    if model.params.norm_eps != 1e-5:
+        raise ValueError(f"llama2.c checkpoints require norm_eps=1e-5, got {model.params.norm_eps}")
+
 def serialize_fp32(file, tensor):
     """ writes one fp32 tensor to file that is open in wb mode """
     d = tensor.detach().cpu().view(-1).to(torch.float32).numpy()
@@ -74,6 +79,7 @@ def quantize_q80(w, group_size):
 
 def legacy_export(model, filepath):
     """ Original export of llama2.c bin files, i.e. version v0 """
+    validate_norm_eps(model)
     out_file = open(filepath, 'wb')
 
     # first write out the header
@@ -134,6 +140,7 @@ def version1_export(model, filepath):
     Export the model weights in full float32 .bin file to be read from C.
     This is same as legacy_export, but with a proper header.
     """
+    validate_norm_eps(model)
     version = 1
 
     out_file = open(filepath, 'wb')
@@ -187,6 +194,7 @@ def version2_export(model, filepath, group_size=64):
     - all other tensors (the rmsnorm params) are kept and exported in fp32
     - quantization is done in groups of group_size to reduce the effects of any outliers
     """
+    validate_norm_eps(model)
     version = 2
 
     # let's first do some validation for this export type
