@@ -6,9 +6,11 @@ import os
 import pytest # pip install pytest
 import requests
 import subprocess
+import struct
 
 
 import torch
+import export
 from model import ModelArgs, Transformer
 from tokenizer import Tokenizer
 
@@ -87,3 +89,18 @@ def test_python():
     text = text.encode('ascii') # turn into bytes
 
     assert text == expected_stdout
+
+@pytest.mark.parametrize("shared", [True, False])
+def test_repeated_legacy_export(shared, tmp_path):
+    args = ModelArgs(dim=8, n_layers=1, n_heads=1, n_kv_heads=1,
+                     vocab_size=8, hidden_dim=8, max_seq_len=8)
+    model = Transformer(args)
+    if not shared:
+        model.output.weight = torch.nn.Parameter(model.tok_embeddings.weight + 1)
+
+    path = tmp_path / "model.bin"
+    for _ in range(2):
+        export.model_export(model, path, version=0)
+        header = struct.unpack_from("7i", path.read_bytes())
+        assert header[5] == (8 if shared else -8)
+        assert model.params.vocab_size == 8
