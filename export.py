@@ -445,6 +445,15 @@ def load_hf_model(model_path):
 
     # load HF model
     hf_model = AutoModelForCausalLM.from_pretrained(model_path)
+
+    # The Python model and both C runtimes use SiLU and bias-free projections.
+    hidden_act = getattr(hf_model.config, "hidden_act", "silu")
+    if hidden_act not in ("silu", "swish"):
+        raise ValueError(f"Unsupported hidden_act={hidden_act!r}: llama2.c requires SiLU")
+    for field in ("attention_bias", "mlp_bias"):
+        if getattr(hf_model.config, field, False):
+            raise ValueError(f"Unsupported {field}=True: llama2.c requires bias-free projections")
+
     hf_dict = hf_model.state_dict()
 
     # convert LlamaConfig to ModelArgs
