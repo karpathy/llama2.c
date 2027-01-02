@@ -78,7 +78,81 @@ void test_prompt_encodings() {
     free_tokenizer(&tokenizer);
 }
 
+void test_matmul() {
+    // Cover scalar tail (<4), 4-wide remainder (4..15), 16-lane blocks (>=16),
+    // mixed remainders, and model dimensions (including 172 where 172 % 16 == 12).
+    const int ns[] = {0, 1, 2, 3, 4, 7, 12, 15, 16, 17, 19, 20, 21, 31, 32, 35, 64, 172, 288};
+    const int ds[] = {1, 2, 3, 5, 4, 3,  4,  5,  4,  3,  5,  4,  3,  4,  3,  5,  8,   7,   9};
+    const int num_cases = (int)(sizeof(ns) / sizeof(ns[0]));
+    const float sentinel = -12345.5f;
+
+    for (int c = 0; c < num_cases; c++) {
+        int n = ns[c];
+        int d = ds[c];
+        float* x = (float*)malloc((size_t)(n > 0 ? n : 1) * sizeof(float));
+        float* w = (float*)malloc((size_t)(d * n > 0 ? d * n : 1) * sizeof(float));
+        float* out = (float*)malloc((size_t)(d + 2) * sizeof(float));
+        out[0] = sentinel;
+        out[d + 1] = sentinel;
+
+        // Deterministic exact-integer inputs test every lane, merge term, and tail index
+        // with zero rounding ambiguity.
+        for (int j = 0; j < n; j++) {
+            x[j] = (float)((j % 7) - 3);
+        }
+        for (int i = 0; i < d; i++) {
+            for (int j = 0; j < n; j++) {
+                w[i * n + j] = (float)(((i * 13 + j * 5) % 11) - 5);
+            }
+        }
+        matmul(out + 1, x, w, n, d);
+        if (out[0] != sentinel || out[d + 1] != sentinel) {
+            printf("matmul sentinel overwritten for n=%d d=%d\n", n, d);
+            exit(EXIT_FAILURE);
+        }
+        for (int i = 0; i < d; i++) {
+            double ref = 0.0;
+            for (int j = 0; j < n; j++) {
+                ref += (double)w[i * n + j] * (double)x[j];
+            }
+            if ((double)out[i + 1] != ref) {
+                printf("matmul exact mismatch n=%d d=%d i=%d: got=%f ref=%f\n",
+                       n, d, i, out[i + 1], ref);
+                exit(EXIT_FAILURE);
+            }
+        }
+
+        // Fractional inputs test bounded floating-point accuracy against double reference.
+        for (int j = 0; j < n; j++) {
+            x[j] = (float)(((j * 37 + 11) % 200) - 100) * 0.01f;
+        }
+        for (int i = 0; i < d; i++) {
+            for (int j = 0; j < n; j++) {
+                w[i * n + j] = (float)(((i * 53 + j * 19 + 7) % 200) - 100) * 0.01f;
+            }
+        }
+        matmul(out + 1, x, w, n, d);
+        for (int i = 0; i < d; i++) {
+            double ref = 0.0;
+            for (int j = 0; j < n; j++) {
+                ref += (double)w[i * n + j] * (double)x[j];
+            }
+            double diff = fabs((double)out[i + 1] - ref);
+            if (diff > 1e-4) {
+                printf("matmul fractional mismatch n=%d d=%d i=%d: got=%f ref=%f diff=%e\n",
+                       n, d, i, out[i + 1], ref, diff);
+                exit(EXIT_FAILURE);
+            }
+        }
+
+        free(x);
+        free(w);
+        free(out);
+    }
+}
+
 int main(int argc, char *argv[]) {
     test_prompt_encodings();
+    test_matmul();
     printf("ALL OK\n");
 }
