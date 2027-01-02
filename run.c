@@ -221,9 +221,36 @@ void matmul(float* xout, float* x, float* w, int n, int d) {
     #pragma omp parallel for private(i)
     for (i = 0; i < d; i++) {
         float val = 0.0f;
+#ifdef __FAST_MATH__
         for (int j = 0; j < n; j++) {
             val += w[i * n + j] * x[j];
         }
+#else
+        // Accumulate 16 independent lanes so strict IEEE-754 builds (-O3)
+        // can auto-vectorize without changing fast-math builds.
+        const float* wi = w + (size_t)i * n;
+        float s[16] = {0};
+        int j = 0;
+        for (; j <= n - 16; j += 16) {
+            for (int k = 0; k < 16; k++) {
+                s[k] += wi[j + k] * x[j + k];
+            }
+        }
+        float r[4];
+        r[0] = (s[0] + s[4]) + (s[8] + s[12]);
+        r[1] = (s[1] + s[5]) + (s[9] + s[13]);
+        r[2] = (s[2] + s[6]) + (s[10] + s[14]);
+        r[3] = (s[3] + s[7]) + (s[11] + s[15]);
+        for (; j <= n - 4; j += 4) {
+            for (int k = 0; k < 4; k++) {
+                r[k] += wi[j + k] * x[j + k];
+            }
+        }
+        val = (r[0] + r[1]) + (r[2] + r[3]);
+        for (; j < n; j++) {
+            val += wi[j] * x[j];
+        }
+#endif
         xout[i] = val;
     }
 }
